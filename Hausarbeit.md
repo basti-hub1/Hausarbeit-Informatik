@@ -8,6 +8,8 @@
 
 ## Die Entwicklung der Transistoren
 
+## Die Enticklung der Intgrierten-Schaltkreisen
+
 ## Zusammenfassung
 
 ## Literatur
