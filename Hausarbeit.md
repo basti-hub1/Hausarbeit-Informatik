@@ -10,6 +10,9 @@
 
 ## Die Enticklung der Intgrierten-Schaltkreisen
 
+
+## Die Zeit der mobilen Endgeräte
+
 ## Zusammenfassung
 
 ## Literatur
